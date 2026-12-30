@@ -16,4 +16,5 @@ Then add `TreeSitterLua` as a dependency of your target.
 
 ## License
 
-MIT
+MIT. The vendored grammar is © 2021 Munif Tanjim, and the package
+wrapper is © 2026 Burin Labs contributors. See [`LICENSE`](LICENSE).
